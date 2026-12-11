@@ -1,0 +1,12 @@
+{
+  "client_id": "https://kingkundo.github.io/saria-client/client.json",
+  "client_name": "Saria",
+  "client_uri": "https://kingkundo.github.io/saria-client/",
+  "logo_uri": "https://kingkundo.github.io/saria-client/logo.png",
+  "application_type": "native",
+  "redirect_uris": ["http://127.0.0.1/callback", "http://localhost/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "token_endpoint_auth_methods_supported": ["none"]
+}
